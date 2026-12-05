@@ -1,0 +1,32 @@
+# prediction-market-lab
+
+Small, runnable examples from my build log on prediction markets: one folder per episode.
+
+I'm building a bot that trades prediction-market arbitrage on Kalshi and Polymarket US, and I'm writing up every step as it happens: what worked, what broke, what it cost. These are the toy versions of the ideas in each episode. They are small enough to read in a minute and change in five.
+
+- **Read the series:** [BigGoldyMan on Medium](https://medium.com/@biggoldyman)
+- **Get each episode a week early:** [biggoldyman.kit.com](https://biggoldyman.kit.com)
+
+## Episodes
+
+| Folder | Episode | What it shows |
+|---|---|---|
+| [`ep01/`](ep01/) | The Polymarket Arbitrage Paper Was Right. It Just Wasn't Enough. | Add up every outcome of an event and check for a gap |
+
+## Running the examples
+
+Python 3.9 or newer. No packages to install.
+
+```bash
+python ep01/check_basket.py
+```
+
+Then change the numbers and run it again. That's the point.
+
+## Not financial advice
+
+These are teaching toys, not a trading system. They ignore fees, order-book depth, partial fills and plenty more. The episodes are about finding out what each simplification costs. Trading prediction markets involves substantial risk.
+
+## License
+
+[MIT](LICENSE)
