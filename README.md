@@ -13,6 +13,7 @@ I'm building a bot that trades prediction-market arbitrage on Kalshi and Polymar
 |---|---|---|
 | [`ep01/`](ep01/) | The Polymarket Arbitrage Paper Was Right. It Just Wasn't Enough. | Add up every outcome of an event and check for a gap |
 | [`ep02/`](ep02/) | The price you see is not the price you pay | Walk the order book and watch the gap shrink as size grows |
+| [`ep03/`](ep03/) | Kelly wasn't wrong. My inputs were. | Size with Kelly, watch a hard-coded input ignore the trade, and see the size loop |
 
 ## Running the examples
 
